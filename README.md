@@ -8,7 +8,7 @@ This Excel dashboard summarizes Vrinda Store’s 2022 sales and order data. It b
 
 ## Dashboard Preview
 
-![Sales Data Analysis Dashboard](images/dashboard.png)
+![Sales Data Analysis Dashboard](Sales%20Performance%20Analysis.png)
 
 ## Analysis Included
 
